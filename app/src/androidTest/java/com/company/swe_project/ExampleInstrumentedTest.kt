@@ -1,4 +1,4 @@
-package com.example.swe_project
+package com.company.swe_project
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

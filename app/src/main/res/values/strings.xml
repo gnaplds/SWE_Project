@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">SWE_Project</string>
+
+    <string name="default_web_client_id">AIzaSyBPp16Y-QWm1p15YY7laDenjWFLscYIaGA</string>
 </resources>

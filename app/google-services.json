@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "395111073474",
+    "project_id": "cartcompanion-a2646",
+    "storage_bucket": "cartcompanion-a2646.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:395111073474:android:66d82b2ebe5c70ff8e1d5b",
+        "android_client_info": {
+          "package_name": "com.company.swe_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPp16Y-QWm1p15YY7laDenjWFLscYIaGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
